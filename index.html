@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheraz Electronic | Premium Gadgets</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Mouse Follower -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="gradient-text">Sheraz</span> Electronic
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="hover-underline">Home</a></li>
+            <li><a href="#categories" class="hover-underline">Shop</a></li>
+            <li><a href="#about" class="hover-underline">About</a></li>
+            <li><a href="#contact" class="hover-underline">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fa-solid fa-search interactive"></i>
+            <i class="fa-solid fa-shopping-cart interactive"></i>
+        </div>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h4 class="fade-in-up">Welcome to the future of sound and power</h4>
+            <h1 class="fade-in-up delay-1">Elevate Your Tech Lifestyle</h1>
+            <p class="fade-in-up delay-2">Discover premium handsfree, ultra-bass earbuds, and lightning-fast chargers tailored for your ultimate mobile experience.</p>
+            <div class="hero-btns fade-in-up delay-3">
+                <a href="#categories" class="btn btn-primary interactive">
+                    Explore Collection <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#latest" class="btn btn-secondary interactive">New Arrivals</a>
+            </div>
+        </div>
+        <div class="hero-image-container fade-in text-center delay-2">
+            <!-- Animated Hero Graphic -->
+            <div class="floating-element float-1"></div>
+            <div class="floating-element float-2"></div>
+            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Premium Earbuds" class="hero-img">
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories-section">
+        <h2 class="section-title text-center">Our <span class="gradient-text">Categories</span></h2>
+        <div class="category-tabs text-center">
+            <button class="tab-btn active interactive" data-target="all">All</button>
+            <button class="tab-btn interactive" data-target="earbuds">Earbuds</button>
+            <button class="tab-btn interactive" data-target="handsfree">Handsfree</button>
+            <button class="tab-btn interactive" data-target="chargers">Chargers</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Product Cards injected by JS -->
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card interactive">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Free Shipping</h3>
+            <p>On all orders over Rs. 2000</p>
+        </div>
+        <div class="feature-card interactive">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Secure Payments</h3>
+            <p>100% secure checkout</p>
+        </div>
+        <div class="feature-card interactive">
+            <i class="fa-solid fa-headset"></i>
+            <h3>24/7 Support</h3>
+            <p>Dedicated technical assistance</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo"><span class="gradient-text">Sheraz</span> Electronic</div>
+                <p>Bringing you the most advanced and modern mobile accessories in Pakistan. Experience tech like never before.</p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook interactive"></i>
+                    <i class="fa-brands fa-instagram interactive"></i>
+                    <i class="fa-brands fa-twitter interactive"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Products</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Sheraz Electronic Market</li>
+                    <li><i class="fa-solid fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> support@sherazelectronic.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Sheraz Electronic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
